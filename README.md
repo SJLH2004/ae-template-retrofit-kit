@@ -1,5 +1,7 @@
 # ae-template-retrofit-kit
 
+![CI coverage](https://img.shields.io/badge/CI-Linux%20%2B%20Windows-informational)
+
 把「拿到一个现成 AE 模板 → 改成自己的内容 → 渲出来 → 验收交片」这条链路脚本化。
 
 起源于一次真实的教学项目：把一套国风水墨片头模板改造成「新青年·芳草行」主题片头
