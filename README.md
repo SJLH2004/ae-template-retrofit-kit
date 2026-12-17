@@ -4,6 +4,12 @@
 
 把「拿到一个现成 AE 模板 → 改成自己的内容 → 渲出来 → 验收交片」这条链路脚本化。
 
+### English overview
+
+Turn an existing After Effects template into your own film by config: copy assets, replace
+text and images, re-time the timeline, regrade, then render and verify against spec. The
+pitfalls are documented in `docs/PITFALLS.md`.
+
 起源于一次真实的教学项目：把一套国风水墨片头模板改造成「新青年·芳草行」主题片头
 （6 组分镜文案 + 6 张图 + 30 秒 + 1920×1080 PAL）。改造过程中踩的坑全部固化在这个
 仓库里 —— 尤其是 `docs/PITFALLS.md`，建议动手前先读。
